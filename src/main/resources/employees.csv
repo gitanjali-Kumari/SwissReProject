@@ -1,0 +1,14 @@
+Id,firstName,lastName,salary,managerId
+1,John,CEO,200000,
+2,Alice,Manager1,70000,1
+3,Bob,Manager2,150000,1
+4,Carol,Manager3,40000,2
+5,David,Manager4,42000,4
+6,Eve,Manager5,43000,5
+7,Frank,Manager6,44000,6
+8,Grace,Employee1,30000,2
+9,Hank,Employee2,32000,2
+10,Ivy,Employee3,35000,3
+11,Jack,Employee4,36000,3
+12,Kate,Employee5,20000,7
+13,Leo,Employee6,21000,7

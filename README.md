@@ -8,3 +8,7 @@
 - "Managers between employee and CEO" excludes the employee and excludes the CEO.
     - Direct report to CEO has 0 managers between.
 - Managers with no direct reports are ignored for salary-rule checks.
+
+## PROJECT
+- use only Java SE (any version), and Junit (any version) for tests.
+- use maven for project structure and build
